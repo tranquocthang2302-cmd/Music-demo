@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/base.css" />
+
+    <link rel="stylesheet" href="./assets/stye.css" />
+
+    <link
+      rel="stylesheet"
+      href="./font/fontawesome-free-7.1.0-web/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./font/themify-icons/themify-icons.css" />
+  </head>
+  <body>
+    <div class="player">
+      <div class="dashboard">
+        <header>
+          <h4>Now playing</h4>
+          <h2></h2>
+        </header>
+        <div class="cd">
+          <div
+            class="cd-thumb"
+            style="background-image: url('./img/making-my-way.jpg')"
+          ></div>
+        </div>
+        <div class="control">
+          <div class="btn btn-repeat">
+            <i class="ti-loop"></i>
+          </div>
+          <div class="btn btn-prev">
+            <i class="ti-control-skip-backward"></i>
+          </div>
+          <div class="btn btn-play">
+            <i class="ti-control-play"></i>
+            <i class="ti-control-pause"></i>
+          </div>
+          <div class="btn btn-next">
+            <i class="ti-control-skip-forward"></i>
+          </div>
+          <div class="btn btn-random">
+            <i class="ti-control-shuffle"></i>
+          </div>
+        </div>
+        <input type="range" class="progress" min="0" value="0" max="100" />
+        <audio id="audio" src=""></audio>
+      </div>
+      <div class="playlist"></div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,86 @@
+body {
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.player {
+  overflow: hidden;
+}
+.dashboard {
+  padding: 16px 16px 14px;
+  background-color: var(--white-color);
+  max-width: 480px;
+  border-bottom: 1px solid #ccc;
+  position: fixed;
+  overflow: hidden;
+}
+header h4 {
+  color: rgb(204, 37, 64);
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+header h2 {
+  font-size: 1.8rem;
+  margin-bottom: 16px;
+}
+
+.cd {
+  width: 200px;
+  margin: 0 auto;
+}
+.cd-thumb {
+  padding-top: 100%;
+  background-size: cover;
+  border-radius: 50%;
+}
+.control {
+  display: flex;
+  margin: 16px 0;
+  height: 60px;
+  justify-content: center;
+}
+.btn.btn-play {
+  display: flex;
+  color: white;
+  background-color: rgb(224, 48, 48);
+  border-radius: 50%;
+  align-items: center;
+  position: relative;
+  top: -2px;
+}
+.progress {
+  -webkit-appearance: none; /* Bỏ style mặc định */
+  width: 90%;
+  height: 4px;
+  background: #ccc; /* màu nền thanh trượt */
+  border-radius: 5px;
+  outline: none;
+  margin-bottom: 16px;
+}
+
+.progress::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 5%; /* chiều ngang */
+  height: 4px; /* độ dày của nút */
+  background: #d6273e; /* màu nút */
+  border-radius: 3px;
+  cursor: pointer;
+}
+.playlist {
+  display: flex;
+  align-items: center;
+}
+.song {
+  width: 70px;
+}
+.body {
+}
+option {
+}
+.song .thumb {
+  padding-top: 100%;
+  background-size: cover;
+  border-radius: 50%;
+}

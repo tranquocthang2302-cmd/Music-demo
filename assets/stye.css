@@ -1,0 +1,152 @@
+body {
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.player {
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+}
+
+.player .control .btn.btn-play .ti-control-pause {
+  display: none;
+}
+
+.player.playing .control .btn.btn-play .ti-control-play {
+  display: none;
+}
+.player.playing .control .btn.btn-play .ti-control-pause {
+  display: block;
+}
+.dashboard {
+  padding: 16px;
+  top: 0;
+  width: 100%;
+  background-color: rgb(133, 188, 182);
+  max-width: 480px;
+  border-bottom: 1px solid #ccc;
+  position: fixed;
+}
+header h4 {
+  color: rgb(204, 37, 64);
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+header h2 {
+  font-size: 1.8rem;
+  margin-bottom: 16px;
+}
+
+.cd {
+  width: 200px;
+  margin: 0 auto;
+}
+.cd-thumb {
+  padding-top: 100%;
+  background-size: cover;
+  border-radius: 50%;
+}
+.control {
+  display: flex;
+  margin: 16px 0;
+  height: 60px;
+  justify-content: center;
+}
+.btn.btn-play {
+  display: flex;
+  color: white;
+  background-color: rgb(224, 48, 48);
+  border-radius: 50%;
+  align-items: center;
+  position: relative;
+  top: -2px;
+}
+.progress {
+  -webkit-appearance: none; /* Bỏ style mặc định */
+  width: 90%;
+  height: 4px;
+  background: white; /* màu nền thanh trượt */
+  border-radius: 5px;
+  outline: none;
+}
+
+.progress::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px; /* chiều ngang */
+  height: 4px; /* độ dày của nút */
+  background: #d6273e; /* màu nút */
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.playlist {
+  width: 100%;
+  padding-top: 32px;
+  margin-top: 375px;
+  max-width: 480px;
+  padding-bottom: 32px;
+  background-color: rgb(133, 188, 182);
+}
+.song {
+  width: 90%;
+  height: 80px;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  border-radius: 2px;
+  margin-left: 20px;
+  margin-bottom: 16px;
+}
+.song.active .author,
+.song.active .tittle,
+.song.active .option {
+  color: #fff;
+}
+
+.song.active {
+  background-color: #ec1f55;
+}
+.song:active {
+  opacity: 0.8;
+}
+
+.thumb {
+  width: 60px;
+  height: 60px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.tittle {
+  font-weight: 600;
+  font-size: 1.6rem;
+}
+.body {
+  text-align: left;
+  margin-left: 16px;
+  width: 75%;
+}
+.author {
+  font-weight: 400;
+  color: #333;
+  font-size: 1.4rem;
+  margin-top: 4px;
+}
+.option {
+  font-size: 2rem;
+  margin-right: 8px;
+  color: #8a8686;
+}
+
+.btn.btn-random.active {
+  color: #ec3232;
+}
+
+.btn.btn-repeat.active {
+  color: #ec3232;
+}
